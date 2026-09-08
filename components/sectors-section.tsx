@@ -17,25 +17,25 @@ const sectors: Sector[] = [
   {
     industry: "AUTOMOTIVE",
     slug: "automotive-industry",
-    image: "/images/banner2.jpg",
+    image: "/images/epe-sheet-stack.png",
     description: "Protective foam for spare parts, bumpers, and precision components.",
   },
   {
     industry: "ELECTRONICS",
     slug: "electronics-industry",
-    image: "/images/banner3.jpg",
+    image: "/images/bubble-wrap-texture.png",
     description: "Anti-static and shock-dampening solutions for PCBs and displays.",
   },
   {
     industry: "PHARMACEUTICAL",
     slug: "pharmaceutical-industry",
-    image: "/images/banner4.jpg",
+    image: "/images/bubble-reflective-texture.png",
     description: "Temperature-resistant and clean-room compliant barrier packaging.",
   },
   {
     industry: "INDUSTRIAL",
     slug: "industrial-industry",
-    image: "/images/banner5.jpg",
+    image: "/images/warehouse_logistics.png",
     description: "Heavy-duty foam and bubble lamination for logistics and OEM supply chains.",
   },
 ];
@@ -48,7 +48,7 @@ export function SectorsSection() {
     <section className="relative overflow-hidden border-y border-border">
       {/* Dynamic photographic backdrop */}
       <div className="absolute inset-0 -z-10">
-        {sectors.map((sector, i) => (
+        {sectors.map((sector) => (
           <div
             key={sector.slug}
             className="absolute inset-0 transition-opacity duration-700 ease-in-out"
@@ -60,7 +60,6 @@ export function SectorsSection() {
               fill
               className="object-cover"
               sizes="100vw"
-              priority={i === 0}
             />
             <div className="absolute inset-0 bg-[#0A192F]/90 backdrop-blur-sm" />
           </div>

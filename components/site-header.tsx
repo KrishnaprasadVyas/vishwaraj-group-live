@@ -18,11 +18,30 @@ const navLinks = [
 export function SiteHeader() {
   const pathname = usePathname();
   const [mobileOpen, setMobileOpen] = useState(false);
+  const [hasScrolled, setHasScrolled] = useState(false);
+
+  const [prevPathname, setPrevPathname] = useState(pathname);
 
   // Close mobile nav on route change
-  useEffect(() => {
+  if (pathname !== prevPathname) {
+    setPrevPathname(pathname);
     setMobileOpen(false);
-  }, [pathname]);
+  }
+
+  // Track scroll position for logo zoom
+  useEffect(() => {
+    const handleScroll = () => {
+      if (window.scrollY > 8) {
+        setHasScrolled(true);
+      } else {
+        setHasScrolled(false);
+      }
+    };
+    // Initialize immediately
+    handleScroll();
+    window.addEventListener("scroll", handleScroll, { passive: true });
+    return () => window.removeEventListener("scroll", handleScroll);
+  }, []);
 
   return (
     <>
@@ -31,20 +50,28 @@ export function SiteHeader() {
           
           {/* Left: Logo Only */}
           <div className="flex flex-1 justify-start h-full items-center">
-            <Link href="/" className="relative h-[48px] w-[260px] shrink-0 flex items-center">
+            <Link 
+              href="/" 
+              style={{
+                transform: hasScrolled ? "scale(1.22)" : "scale(1.0)",
+                transformOrigin: "left center",
+                transition: "transform 400ms cubic-bezier(0.16, 1, 0.3, 1)"
+              }}
+              className="relative h-[56px] w-[280px] shrink-0 flex items-center"
+            >
               <Image
                 src="/images/logo.png"
                 alt="Vishwaraj Polychem logo"
                 fill
                 className="object-contain object-left"
-                sizes="260px"
+                sizes="280px"
                 priority
               />
             </Link>
           </div>
 
           {/* Center: Navigation Links */}
-          <nav className="hidden lg:flex items-center gap-8 h-full">
+          <nav aria-label="Primary navigation" className="hidden lg:flex items-center gap-8 h-full">
             {navLinks.map((link) => {
               const isActive = pathname === link.href || (link.href !== '/' && pathname.startsWith(link.href));
               
@@ -52,6 +79,7 @@ export function SiteHeader() {
                 <Link
                   key={link.href}
                   href={link.href}
+                  aria-current={isActive ? "page" : undefined}
                   className={`relative flex items-center h-full text-[14px] font-semibold transition-colors duration-200 group ${
                     isActive ? "text-[#004080]" : "text-[#4B5563] hover:text-[#004080]"
                   }`}
@@ -85,6 +113,8 @@ export function SiteHeader() {
             <button
               onClick={() => setMobileOpen(!mobileOpen)}
               aria-label={mobileOpen ? "Close menu" : "Open menu"}
+              aria-expanded={mobileOpen}
+              aria-controls="mobile-navigation"
               className="flex items-center justify-center p-2 text-slate-700 hover:text-[#004080] transition-colors lg:hidden ml-4"
             >
               {mobileOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -95,6 +125,8 @@ export function SiteHeader() {
 
       {/* Mobile nav panel */}
       <div
+        id="mobile-navigation"
+        aria-hidden={!mobileOpen}
         className={`fixed inset-0 z-40 bg-white lg:hidden transition-transform duration-300 pt-[70px] ${
           mobileOpen ? "translate-x-0" : "translate-x-full"
         }`}
@@ -107,6 +139,7 @@ export function SiteHeader() {
                 <Link
                   key={link.href}
                   href={link.href}
+                  aria-current={isActive ? "page" : undefined}
                   className={`text-[16px] font-semibold py-3 border-b border-gray-100 ${
                     isActive ? "text-[#004080]" : "text-[#4B5563]"
                   }`}

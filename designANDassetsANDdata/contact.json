@@ -13,7 +13,7 @@
     },
     {
       "type": "associated_entity",
-  "companyName": "Shreeniwas Casttech Industries",
+      "companyName": "Shreeniwas Casttech Industries",
       "location": "Chakan, Pune, Maharashtra, India",
       "note": "Associated entity for die casting components manufacturing"
     }
@@ -29,35 +29,28 @@
       "number": "+91 8999884602",
       "type": "secondary",
       "countryCode": "+91"
-    },
-    {
-      "number": "+91-8983188989",
-      "type": "associated_entity",
-      "entityName": "Shreeniwas Casttech Industries",
-      "countryCode": "+91"
     }
   ],
   "emails": [
     {
-      "email": "vishwaraj99@rediffmail.com",
-      "type": "primary"
+      "email": "noreply@vishwarajpolychem.com",
+      "type": "noreply"
     },
     {
-      "email": "info@vishwarajgroup.com",
-      "type": "general_inquiry"
+      "email": "vishwaraj99@rediffmail.com",
+      "type": "primary"
     },
     {
       "email": "vishwarajppl18@gmail.com",
       "type": "alternate"
     },
     {
-      "email": "sales@vishwaraj.com",
-      "type": "sales"
+      "email": "info@vishwarajgroup.com",
+      "type": "general_inquiry"
     },
     {
-      "email": "shreeniwascasttech@gmail.com",
-      "type": "associated_entity",
-      "entityName": "Shreeniwas Casttech Industries"
+      "email": "sales@vishwarajpolychem.com",
+      "type": "sales"
     }
   ],
   "website": "https://www.vishwarajgroup.com/",
