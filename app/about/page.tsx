@@ -72,7 +72,7 @@ export default function AboutPage() {
           <Reveal delay={0.2}>
             <div className="relative aspect-[4/3] w-full rounded-2xl overflow-hidden shadow-2xl">
               <Image
-                src="/images/hero_factory.png"
+                src="/images/vishwarajpolychem.jpeg"
                 alt="Vishwaraj Polychem Manufacturing Facility"
                 fill
                 className="object-cover"
@@ -97,7 +97,7 @@ export default function AboutPage() {
             <div className="grid grid-cols-2 gap-4">
               <div className="relative aspect-square rounded-2xl overflow-hidden shadow-sm">
                 <Image
-                  src="/images/warehouse_logistics.png"
+                  src="/images/bubble-film.jpeg"
                   alt="Warehouse & Logistics"
                   fill
                   className="object-cover"

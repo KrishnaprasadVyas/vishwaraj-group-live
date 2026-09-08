@@ -23,7 +23,7 @@ export default function Home() {
       <section className="relative w-full min-h-screen flex flex-col justify-center overflow-hidden pt-32 px-6 lg:px-12 bg-primary">
         <div className="absolute inset-0 z-0">
           <Image
-            src="/images/hero_factory.png"
+            src="/images/vishwarajpolychem.jpeg"
             alt="Advanced manufacturing facility"
             fill
             className="object-cover opacity-40 mix-blend-overlay hover:scale-105 transition-transform duration-[20s] ease-out"

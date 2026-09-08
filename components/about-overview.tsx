@@ -42,9 +42,9 @@ export function AboutOverview() {
           </div>
 
           <Reveal delay={0.3}>
-            <div className="relative aspect-[4/5] w-full rounded-[2rem] overflow-hidden shadow-2xl">
+            <div className="relative aspect-[4/3] w-full rounded-[2rem] overflow-hidden shadow-2xl">
               <Image
-                src="/images/epe_11.png"
+                src="/images/vishwarajpolychem.jpeg"
                 alt="Vishwaraj Polychem Manufacturing Production"
                 fill
                 className="object-cover hover:scale-105 transition-transform duration-[10s]"

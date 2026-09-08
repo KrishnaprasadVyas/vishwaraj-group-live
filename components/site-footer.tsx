@@ -7,6 +7,7 @@ import { cleanContactDetails, footerLinks, productGroups, siteConfig } from "@/l
 export function SiteFooter() {
   const primaryAddress = cleanContactDetails.addresses?.[0];
   const primaryPhone = cleanContactDetails.phoneNumbers?.[0];
+  const secondaryPhone = cleanContactDetails.phoneNumbers?.[1];
   const primaryEmail = cleanContactDetails.emails?.[0];
   const secondaryEmail = cleanContactDetails.emails?.[1];
 
@@ -51,6 +52,12 @@ export function SiteFooter() {
                 <a href={`tel:${primaryPhone.number}`} className="flex gap-3 items-center hover:text-white transition-colors">
                   <Phone className="h-4 w-4 shrink-0 text-accent" />
                   <span>{primaryPhone.formatted ?? primaryPhone.number}</span>
+                </a>
+              )}
+              {secondaryPhone && (
+                <a href={`tel:${secondaryPhone.number}`} className="flex gap-3 items-center hover:text-white transition-colors">
+                  <Phone className="h-4 w-4 shrink-0 text-accent" />
+                  <span>{secondaryPhone.formatted ?? secondaryPhone.number}</span>
                 </a>
               )}
               {primaryEmail && (

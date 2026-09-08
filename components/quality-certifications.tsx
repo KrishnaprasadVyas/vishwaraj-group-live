@@ -17,8 +17,8 @@ export function QualityCertifications() {
       {/* Abstract Background Overlay */}
       <div className="absolute inset-0 opacity-10">
         <Image
-          src="/images/hero_factory.png"
-          alt="Factory Texture"
+          src="/images/vishwarajpolychem.jpeg"
+          alt="Vishwaraj Polychem Facility"
           fill
           className="object-cover"
         />

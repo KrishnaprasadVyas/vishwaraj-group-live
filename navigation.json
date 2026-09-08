@@ -238,56 +238,6 @@
         "label": "Crosslinked Foam",
         "url": "/crosslinked-foam.php"
       }
-    ],
-    "dieCastingProducts": [
-      {
-        "label": "Gravity Die Casting",
-        "type": "associated_entity_product"
-      },
-      {
-        "label": "Shell Core Casting",
-        "type": "associated_entity_product"
-      },
-      {
-        "label": "Finished Components",
-        "type": "associated_entity_product"
-      },
-      {
-        "label": "Non Ferrous Die Casting",
-        "type": "associated_entity_product"
-      },
-      {
-        "label": "Aluminum Die Casting",
-        "type": "associated_entity_product"
-      },
-      {
-        "label": "Aluminum Footrest",
-        "type": "associated_entity_product"
-      },
-      {
-        "label": "CNC Components",
-        "type": "associated_entity_product"
-      },
-      {
-        "label": "VMC Components",
-        "type": "associated_entity_product"
-      },
-      {
-        "label": "Valve Casting",
-        "type": "associated_entity_product"
-      },
-      {
-        "label": "LED Street Light Casting",
-        "type": "associated_entity_product"
-      },
-      {
-        "label": "Gearbox Casting",
-        "type": "associated_entity_product"
-      },
-      {
-        "label": "Manifold Die Casting",
-        "type": "associated_entity_product"
-      }
     ]
   },
   "headerContactInfo": {

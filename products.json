@@ -61,10 +61,7 @@
           "specifications": {
             "layers": ["Bubble film", "Woven sack lamination"]
           },
-          "applications": [
-            "Heavy-duty packaging",
-            "Industrial applications"
-          ]
+          "applications": ["Heavy-duty packaging", "Industrial applications"]
         },
         {
           "id": "bubble-with-pe-foam-laminated-bags",
@@ -72,7 +69,11 @@
           "description": "Bubble with PE foam laminated bags are designed to offer superior protection and cushioning for delicate items. These bags integrate the soft, air-filled bubbles of traditional bubble wrap with a layer of polyethylene (PE) foam, which provides additional shock absorption and insulation. The PE foam layer enhances the cushioning effect, reducing the risk of damage from impacts and vibrations during shipping or storage. The laminated construction ensures that the bags are both durable and resilient.",
           "specifications": {
             "layers": ["Bubble wrap", "PE Foam lamination"],
-            "features": ["Superior protection", "Shock absorption", "Insulation"]
+            "features": [
+              "Superior protection",
+              "Shock absorption",
+              "Insulation"
+            ]
           },
           "applications": [
             "Fragile electronics",
@@ -118,11 +119,7 @@
           "description": "Bubble with kraft paper laminated sheets offer a versatile and protective packaging solution by combining the cushioning benefits of bubble wrap with the strength and durability of kraft paper. The kraft paper layer provides an added layer of toughness, enhancing resistance to tearing and abrasion, while the bubble wrap layer absorbs shocks and impacts.",
           "specifications": {
             "layers": ["Bubble wrap", "Kraft paper lamination"],
-            "features": [
-              "Tear resistance",
-              "Abrasion resistance",
-              "Rigidity"
-            ]
+            "features": ["Tear resistance", "Abrasion resistance", "Rigidity"]
           },
           "applications": [
             "Fragile glassware",
@@ -173,22 +170,7 @@
             "Automotive and industrial applications for noise and vibration reduction"
           ]
         },
-        {
-          "id": "epe-sheet-rolls-and-sheet-applications",
-          "name": "EPE Sheet Rolls & Sheet Applications",
-          "description": "EPE Sheet Rolls And Sheet Application provides versatile packaging and cushioning solutions across multiple industries.",
-          "specifications": {
-            "form": "Rolls and Sheets"
-          },
-          "applications": [
-            "Packaging solutions: Dust covers, bubble wrap, corner pads, support pads, PE packaging buffers, encapsulation blocks, display usage etc.",
-            "Packaging of consumer durables and white goods like TV covers, Refrigerator packaging, LCD/LED packaging etc.",
-            "Packing material for painted surface of components",
-            "Expansion joint filler Construction etc.",
-            "Automobiles: Carpet underlays, gaskets, seat cushion inserts, door liners, side / roof panels etc.",
-            "Transit packing of vehicles, returnable/multiple use packing material, domestic and exports spares packing, component packing, packing material for 2-wheelers steering wheel covers, windshield covers, die-punch wheel arch pads etc."
-          ]
-        },
+
         {
           "id": "epe-foam-tube",
           "name": "EPE Foam Tube",
@@ -241,11 +223,7 @@
               "Chemical Resistant: Inert to most corrosive chemicals such as acids, alkalies and other chemical solvents"
             ]
           },
-          "applications": [
-            "Insulation",
-            "Packaging",
-            "General industrial use"
-          ]
+          "applications": ["Insulation", "Packaging", "General industrial use"]
         }
       ]
     },
@@ -312,11 +290,7 @@
             "Die Cut Components",
             "Foam Types From Sealing Die Gaskets"
           ],
-          "applications": [
-            "Packaging",
-            "Transporting",
-            "Marketing objectives"
-          ]
+          "applications": ["Packaging", "Transporting", "Marketing objectives"]
         }
       ]
     },
@@ -430,10 +404,7 @@
           "name": "Stretch Film",
           "description": "Stretch Film is wrapped around items and Pallets. It's an Affordable way to protect your Pallets load as well as keep items clean during transport. Stretch wrap Film is offered as hand Stretch Film and Machine Stretch Film Rolls.",
           "specifications": {
-            "types": [
-              "Hand Stretch Film",
-              "Machine Stretch Film"
-            ],
+            "types": ["Hand Stretch Film", "Machine Stretch Film"],
             "grades": [
               "Manual Grade Stretch Film",
               "Machine Grade Stretch Film",
@@ -553,95 +524,6 @@
           ]
         }
       ]
-    },
-    {
-      "categoryName": "Die Casting Components (Associated Entity)",
-      "products": [
-        {
-          "id": "gravity-die-casting",
-          "name": "Gravity Die Casting",
-          "description": "Precision gravity die casting components manufactured by associated entity Shreeniwas Casttech Industries.",
-          "specifications": {},
-          "applications": ["Automotive", "Industrial"]
-        },
-        {
-          "id": "shell-core-casting",
-          "name": "Shell Core Casting",
-          "description": "High-precision shell core casting components.",
-          "specifications": {},
-          "applications": ["Automotive", "Industrial"]
-        },
-        {
-          "id": "finished-components",
-          "name": "Finished Components",
-          "description": "Ready-to-use finished die-cast components.",
-          "specifications": {},
-          "applications": ["Various industries"]
-        },
-        {
-          "id": "non-ferrous-die-casting",
-          "name": "Non Ferrous Die Casting",
-          "description": "Die casting in non-ferrous metals.",
-          "specifications": {},
-          "applications": ["Automotive", "Industrial"]
-        },
-        {
-          "id": "aluminum-die-casting",
-          "name": "Aluminum Die Casting",
-          "description": "Precision aluminum die casting components.",
-          "specifications": {},
-          "applications": ["Automotive", "Industrial"]
-        },
-        {
-          "id": "aluminum-footrest",
-          "name": "Aluminum Footrest",
-          "description": "Cast aluminum footrest components.",
-          "specifications": {},
-          "applications": ["Automotive"]
-        },
-        {
-          "id": "cnc-components",
-          "name": "CNC Components",
-          "description": "Computer Numerical Control machined precision components.",
-          "specifications": {},
-          "applications": ["Precision engineering", "Industrial"]
-        },
-        {
-          "id": "vmc-components",
-          "name": "VMC Components",
-          "description": "Vertical Machining Center produced components.",
-          "specifications": {},
-          "applications": ["Precision engineering", "Industrial"]
-        },
-        {
-          "id": "valve-casting",
-          "name": "Valve Casting",
-          "description": "Cast valve components.",
-          "specifications": {},
-          "applications": ["Fluid control systems", "Industrial"]
-        },
-        {
-          "id": "led-street-light-casting",
-          "name": "LED Street Light Casting",
-          "description": "Die cast housings and components for LED street lights.",
-          "specifications": {},
-          "applications": ["Street lighting", "Infrastructure"]
-        },
-        {
-          "id": "gearbox-casting",
-          "name": "Gearbox Casting",
-          "description": "Cast gearbox components.",
-          "specifications": {},
-          "applications": ["Automotive", "Industrial machinery"]
-        },
-        {
-          "id": "manifold-die-casting",
-          "name": "Manifold Die Casting",
-          "description": "Die cast manifold components.",
-          "specifications": {},
-          "applications": ["Automotive", "Fluid systems"]
-        }
-      ]
     }
   ],
   "totalProducts": 26,
@@ -655,7 +537,6 @@
     "Nitril Foam",
     "Stretch Film & BOPP Tapes",
     "Export Packaging Items",
-    "Industrial Chemicals",
-    "Die Casting Components"
+    "Industrial Chemicals"
   ]
 }

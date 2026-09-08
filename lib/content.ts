@@ -178,23 +178,23 @@ export function getStaticPathList() {
 export function getProductImage(slug: string, categorySlug?: string): string {
   switch (slug) {
     case "air-bubble-film":
-      return "/images/bubble-wrap-texture.png";
+      return "/images/bubble-film.jpeg";
     case "2-layer-bubble-bags":
       return "/images/p12.png";
     case "3-layer-bubble-bags":
       return "/images/p13.png";
     case "bubble-with-woven-sack-laminated-bags-sheet":
-      return "/images/p2.png";
+      return "/images/kraft-laminated-bubble.jpeg";
     case "bubble-with-pe-foam-laminated-bags":
-      return "/images/p3.png";
+      return "/images/kraft-laminated-bubble.jpeg";
     case "bubble-with-aluminium-film-laminated-bags-sheet":
-      return "/images/bubble-reflective-texture.png";
+      return "/images/kraft-laminated-bubble.jpeg";
     case "antistatic-bubble-bags":
       return "/images/bubble-reflective-texture.png";
     case "bubble-with-kraft-paper-laminated-sheet":
-      return "/images/p2.png";
+      return "/images/kraft-laminated-bubble.jpeg";
     case "3d-bubble-bags":
-      return "/images/vproduct3.jpg";
+      return "/images/3d-bubble-bag.jpeg";
 
     case "epe-sheet-and-sheet-application":
       return "/images/epe-sheet-stack.png";
@@ -208,7 +208,7 @@ export function getProductImage(slug: string, categorySlug?: string): string {
       return "/images/epe-sheet-stack.png";
 
     case "pu-foam-sheet":
-      return "/images/epe_11.png"; // foam packaging trays
+      return "/images/pu-foam.jpeg";
     case "crosslinked-foam":
       return "/images/p3.png"; // grey die-cut foam insert
     case "epdm-foam":
@@ -246,7 +246,7 @@ export function getProductImage(slug: string, categorySlug?: string): string {
 
     default:
       if (categorySlug === "air-bubble-film") {
-        return "/images/bubble-wrap-texture.png";
+        return "/images/bubble-film.jpeg";
       } else if (categorySlug === "epe-foam") {
         return "/images/epe-sheet-stack.png";
       } else if (
