@@ -184,11 +184,11 @@ export function getProductImage(slug: string, categorySlug?: string): string {
     case "3-layer-bubble-bags":
       return "/images/products/3-layer-bubble-bags.jpg";
     case "bubble-with-woven-sack-laminated-bags-sheet":
-      return "/images/kraft-laminated-bubble.jpeg";
+      return "/images/bubble-with-woven-sack-laminated.jpeg";
     case "bubble-with-pe-foam-laminated-bags":
-      return "/images/kraft-laminated-bubble.jpeg";
+      return "/images/bubble-with-pe-foam-laminated.jpeg";
     case "bubble-with-aluminium-film-laminated-bags-sheet":
-      return "/images/kraft-laminated-bubble.jpeg";
+      return "/images/bubble-with-aluminium-film-laminated.jpeg";
     case "antistatic-bubble-bags":
       return "/images/products/antistatic-bubble-bags.jpg";
     case "bubble-with-kraft-paper-laminated-sheet":
