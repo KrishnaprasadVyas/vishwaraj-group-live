@@ -141,6 +141,10 @@ export function SiteFooter() {
         <div className="mx-auto flex w-full max-w-7xl flex-col gap-3 px-6 py-5 text-xs text-zinc-500 sm:flex-row sm:items-center sm:justify-between sm:px-8 lg:px-8">
           <span>© {new Date().getFullYear()} {siteConfig.companyName}. All rights reserved.</span>
           <span>Established {siteConfig.foundedYear} · Talawade MIDC, Pune, Maharashtra, India</span>
+          <span>
+            Website by{" "}
+            <a className="hover:text-zinc-300 hover:underline" href="https://www.kmai.tech" target="_blank" rel="noopener">KMAI.tech</a>
+          </span>
         </div>
       </div>
     </footer>
